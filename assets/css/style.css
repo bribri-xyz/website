@@ -19,8 +19,8 @@
   --line: rgba(14, 26, 43, 0.14);
 
   --f-display: "Fraunces", Georgia, serif;
-  --f-body: "Newsreader", Georgia, serif;
-  --f-mono: "JetBrains Mono", ui-monospace, monospace;
+  --f-body: "Inter", system-ui, sans-serif;
+  --f-mono: "Inter", system-ui, sans-serif;
 
   --max: 1240px;
   --read: 700px;
@@ -467,7 +467,7 @@ table.budget td:last-child, table.budget th:last-child { text-align: right; font
   background: #121212; color: #f1f1f1; border-radius: 10px; overflow: hidden; max-width: 980px; margin-inline: auto;
   display: grid; grid-template-columns: 320px 1fr;
   box-shadow: 0 40px 80px -40px rgba(0,0,0,.7);
-  font-family: "Inter Tight", system-ui, sans-serif; font-size: .95rem;
+  font-family: var(--f-body); font-size: .95rem;
 }
 .player__side { background: linear-gradient(180deg, #b5622b 0%, #3a1f10 70%, #121212 100%); padding: 26px; }
 .player__side img { border-radius: 6px; box-shadow: 0 20px 40px rgba(0,0,0,.5); }
@@ -658,3 +658,30 @@ table.budget td:last-child, table.budget th:last-child { text-align: right; font
   .phead__num { display: none; }
 }
 .pcard--gold .pcard__no { color: var(--ink); }
+
+/* ---------------- SIMPLIFIED TYPOGRAPHY ----------------
+   Two typefaces only: Fraunces for headings, Inter for everything else. */
+body { font-size: clamp(16px, 0.5vw + 14px, 18px); line-height: 1.7; }
+.prose { font-size: clamp(17px, 0.5vw + 15px, 19px); }
+
+/* labels: no monospace, gentler tracking */
+.mono, .eyebrow, .kicker, .tag, .nav__links a, .nav__toggle, .pcard__no, .pcard__go,
+.thread__k, .prose h2 .n, .essay-head .meta, .refs h3, .rmap__k, .rmap__head > div,
+.outline-cmp h4, .blk small, .genre-label .aud, .memo h4, .memo .summary b, .phase b,
+table.budget th, .cta-box b, .why b, .rq small, .filters button, .src__type, .src__stance,
+.src details summary, .mrow b, .appeal, .toc, .skill-card b, .btn, .legend, .toolbar button, .toolbar a,
+.player__part, .grant__side dt, .hero__meta, .snav .mono {
+  letter-spacing: 0.06em; font-weight: 600;
+}
+.rnote, .memo__hdr, .grant__side dl { letter-spacing: 0; }
+
+/* headings: upright, no italic accents or outlines */
+h1 em, h2 em, h3 em, .h2 em, .pcard__title em, .next__t em { font-style: normal; }
+.hero h1, .phead h1, .h2, .pcard__title, .artifact-head h2, .essay-head h2, .next__t { font-weight: 500; font-variation-settings: normal; }
+.hero h1 { letter-spacing: -0.03em; line-height: 0.95; }
+.hero h1 .outline { color: var(--paper); -webkit-text-stroke: 0; font-weight: 500; }
+.phead__num { display: none; }
+.ticker__track, .stamp__core, .footer .big, .pull, .prose blockquote, .rq { font-style: normal; }
+.pcard__stamp { display: none; }
+.prose .dropcap::first-letter { font-weight: 500; }
+.hero h1 em, .phead h1 em, .essay-head h2 em { font-style: normal; font-weight: 500; }
