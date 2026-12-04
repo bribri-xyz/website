@@ -11,3 +11,6 @@ The ENC 2135 (Fall 2026) writing ePortfolio of Bri Dunphy, Florida State Univers
 | `references.html` | All sources used in the portfolio, in APA format |
 
 It's a plain static site with no build step. To publish it with GitHub Pages, go to **Settings → Pages → Deploy from a branch**, pick the branch, and choose `/ (root)`.
+
+Repository: https://github.com/bribri-xyz/website.git
+Live site (GitHub Pages): https://bribri-xyz.github.io/website/
