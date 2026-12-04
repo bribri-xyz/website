@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" fill="none">
+  <!-- music staff -->
+  <g stroke="#ceb888" stroke-opacity="0.35" stroke-width="1.5">
+    <path d="M0 40 C 220 20, 420 70, 900 30"/>
+    <path d="M0 55 C 220 35, 420 85, 900 45"/>
+    <path d="M0 70 C 220 50, 420 100, 900 60"/>
+    <path d="M0 85 C 220 65, 420 115, 900 75"/>
+    <path d="M0 100 C 220 80, 420 130, 900 90"/>
+  </g>
+  <!-- notes -->
+  <g fill="#ceb888" fill-opacity="0.55" stroke="#ceb888" stroke-opacity="0.55" stroke-width="2">
+    <ellipse cx="300" cy="78" rx="8" ry="6" transform="rotate(-20 300 78)"/><path d="M307 76 V 38"/>
+    <ellipse cx="380" cy="64" rx="8" ry="6" transform="rotate(-20 380 64)"/><path d="M387 62 V 26"/>
+    <path d="M307 38 L 387 26" stroke-width="5"/>
+    <ellipse cx="500" cy="88" rx="8" ry="6" transform="rotate(-20 500 88)"/><path d="M507 86 V 50"/><path d="M507 50 q 14 8 8 22" fill="none"/>
+    <ellipse cx="620" cy="60" rx="8" ry="6" transform="rotate(-20 620 60)"/><path d="M627 58 V 22"/>
+    <ellipse cx="680" cy="70" rx="8" ry="6" transform="rotate(-20 680 70)"/><path d="M687 68 V 32"/>
+    <path d="M627 22 L 687 32" stroke-width="5"/>
+    <ellipse cx="800" cy="50" rx="8" ry="6" transform="rotate(-20 800 50)"/><path d="M807 48 V 12"/><path d="M807 12 q 14 8 8 22" fill="none"/>
+  </g>
+</svg>

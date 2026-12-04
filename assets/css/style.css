@@ -68,3 +68,20 @@ footer {
   table { font-size: 0.75em; }
   th, td { padding: 6px; }
 }
+
+/* ---- Theme customization: jazz diplomacy + FSU garnet and gold ---- */
+header {
+  background: #782f40 url("../img/header-music.svg") right center / auto 100% no-repeat;
+  border-bottom: 5px solid #ceb888;
+  padding: 22px 20px 16px;
+}
+.site-title { font-size: 1.7em; letter-spacing: 0.02em; }
+.site-tagline { margin: 0 0 10px; color: #ceb888; font-family: Arial, Helvetica, sans-serif; font-size: 0.85em; font-style: italic; }
+h1 { border-left: 6px solid #ceb888; padding-left: 12px; }
+h2 { border-bottom: 2px solid #ceb888; }
+.paper { border-top: 4px solid #782f40; }
+th { background: #f3ece0; }
+footer { background: #2b1218; color: #e8dcc4; border-top: 5px solid #ceb888; }
+footer a { color: #ceb888; }
+@media (max-width: 600px) { header { background-size: auto 60%; background-position: right bottom; } }
+.paper { overflow-wrap: anywhere; } .paper table col { width: auto !important; }
