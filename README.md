@@ -7,7 +7,6 @@ The ENC 2135 (Fall 2026) writing ePortfolio of Bri Dunphy, Florida State Univers
 | `index.html` | Home page and requirements checklist |
 | `reflection.html` | Reflective statement (1,000+ words) |
 | `campaign.html` | Revised Project 2: multigenre persuasive campaign, with a list of revisions made |
-| `original-draft.html` | Original Project 2 campaign, exactly as first submitted |
 | `artifacts.html` | Annotated bibliography, audience & genre chart, revision notes |
 | `references.html` | All sources used in the portfolio, in APA format |
 
